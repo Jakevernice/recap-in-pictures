@@ -1,0 +1,28 @@
+# Personal photos, rendered videos, and saved picker coordinates
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.mp4
+*.MP4
+.recap_positions.json
+
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

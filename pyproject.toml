@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recap-in-pictures"
+version = "0.1.0"
+description = "Generate an off-center infinite zoom-out seamless loop reel from a folder of JPEG photos."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "Pillow>=13.0.0",
+]
+
+[project.scripts]
+recap-in-pictures = "make_recap:main"
+
+[tool.setuptools]
+py-modules = ["make_recap"]
