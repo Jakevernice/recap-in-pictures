@@ -1,6 +1,7 @@
 # recap-in-pictures
 
-https://github.com/user-attachments/assets/f7f8d539-8f69-4209-bca4-8dd06ade0971
+<img width="480" height="320" alt="recap" src="https://github.com/user-attachments/assets/8585fb56-2175-427e-8d6c-5d65af7ccf58" />
+
 
 Generate an off-center recursive infinite zoom-out video reel from a folder of JPEG photos, complete with seamless looping, stop-motion cadence, optional 7-segment EXIF date stamps, film grain/color grading, and an interactive inset-position picker so nested frames never cover faces.
 
